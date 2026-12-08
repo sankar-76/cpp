@@ -1,0 +1,3 @@
+value = 2 types
+++ increment => pre inc ++a and post inc a++
+-- decrement => pre --a  and post a--
